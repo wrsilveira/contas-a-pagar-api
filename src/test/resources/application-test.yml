@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/contas_pagar_test
+    username: contas
+    password: contas123
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+  rabbitmq:
+    host: localhost
+
+app:
+  jwt:
+    secret: test-secret-key-with-minimum-32-characters
+    expiration-ms: 3600000

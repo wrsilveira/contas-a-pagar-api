@@ -1,0 +1,4 @@
+data_vencimento;valor;descricao;fornecedor_id
+2026-06-10;250.50;Conta de luz;1
+2026-06-15;89.90;Internet fibra;1
+2026-07-01;1200.00;Aluguel sala;2
